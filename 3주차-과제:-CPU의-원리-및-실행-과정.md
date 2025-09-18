@@ -37,7 +37,6 @@ CPU가 메모리에서 데이터를 읽거나 쓸 때, 그 데이터가 위치�
 
 ### 1단계: 인출 (Fetch) - 명령어를 가져오는 단계
 <img width="..." height="..." alt="스크린샷 2025-09-18 181110" src="https://github.com/user-attachments/assets/7a578bec-434a-4612-97c0-5fb07b8eea2f" />
-<img width="..." height="..." alt="스크린샷 2025-09-18 182800" src="https://github.com/user-attachments/assets/e38ac2e2-8d89-48e1-ae7d-f22445cfcb3a" />
  
 
 CPU가 메모리에서 다음에 실행할 명령어를 가져오는 단계입니다.
@@ -54,7 +53,9 @@ CPU가 메모리에서 다음에 실행할 명령어를 가져오는 단계입�
 
 
 ### 2단계: 해독 (Decode) - 명령어의 의미를 파악하는 단계
-<img width="..." height="..." alt="스크린샷 2025-09-18 181816" src="https://github.com/user-attachments/assets/79bef211-b414-4893-b41b-81107bdcde6a" />
+<img width="..." height="..." alt="스크린샷 2025-09-18 183020" src="https://github.com/user-attachments/assets/b70c65e7-9129-4b2f-849e-8c83a03704b2" />
+<img width="..." height="..." alt="스크린샷 2025-09-18 182800" src="https://github.com/user-attachments/assets/e38ac2e2-8d89-48e1-ae7d-f22445cfcb3a" />
+
 
 가져온 명령어가 무엇을 해야 하는지 CPU가 이해하는 단계입니다.
 
