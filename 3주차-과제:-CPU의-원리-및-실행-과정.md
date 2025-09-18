@@ -73,6 +73,8 @@ ADD 11 실행: 다음 명령어 ADD 11이 인출, 해독된 후 실행됩니다.
 
 
 ### 4단계: 저장 (Store) - 결과를 메모리에 기록하는 단계
+<img width="3580" height="1860" alt="스크린샷 2025-09-18 182554" src="https://github.com/user-attachments/assets/08776937-9bc4-4ec2-850e-05fd4fa6707f" />
+
 연산 결과를 최종적으로 메모리에 옮기는 단계입니다.
 
 STORE 12 실행: 마지막 명령어인 STORE 12가 인출, 해독된 후 실행됩니다.
