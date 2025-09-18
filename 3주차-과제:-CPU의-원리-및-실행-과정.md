@@ -65,7 +65,7 @@ CPU가 메모리에서 다음에 실행할 명령어를 가져오는 단계입�
 
 
 ### 3단계: 실행 (Execute) - 명령에 따라 작업을 수행하는 단계
-<img width="..." height="..." alt="스크린샷 2025-09-18 182243" src="https://github.com/user-attachments/assets/759658e7-8309-4064-a485-c6ad5d3edc21" />
+<img width="..." height="..." alt="스크린샷 2025-09-18 183153" src="https://github.com/user-attachments/assets/30cf7b66-7ed0-4ea4-8ec8-9a3210a6eeb8" />
 
 해독된 명령어에 맞춰 CPU의 각 부품이 실제로 동작하는 단계입니다.
 
