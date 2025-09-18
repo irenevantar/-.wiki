@@ -51,6 +51,8 @@ CPU가 메모리에서 다음에 실행할 명령어를 가져오는 단계입�
 
 
 ### 2단계: 해독 (Decode) - 명령어의 의미를 파악하는 단계
+<img width="..." height="..." alt="스크린샷 2025-09-18 181110" src="https://github.com/user-attachments/assets/554ddd4f-d0f2-4c7f-8c95-64ff0e810bca" />
+
 가져온 명령어가 무엇을 해야 하는지 CPU가 이해하는 단계입니다.
 
 명령어 레지스터: 인출 단계에서 가져온 명령어 LOAD 10이 이 레지스터에 들어 있습니다.
