@@ -36,7 +36,7 @@ CPU가 메모리에서 데이터를 읽거나 쓸 때, 그 데이터가 위치�
 
 
 ### 1단계: 인출 (Fetch) - 명령어를 가져오는 단계
-<img width="3749" height="1910" alt="스크린샷 2025-09-18 181110" src="https://github.com/user-attachments/assets/7a578bec-434a-4612-97c0-5fb07b8eea2f" />
+<img src="..." alt="..." style="width: 100%; aspect-ratio: 16 / 9; object-fit: contain;" />
 
 CPU가 메모리에서 다음에 실행할 명령어를 가져오는 단계입니다.
 
