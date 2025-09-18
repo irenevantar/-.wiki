@@ -36,7 +36,10 @@ CPU가 메모리에서 데이터를 읽거나 쓸 때, 그 데이터가 위치�
 
 
 ### 1단계: 인출 (Fetch) - 명령어를 가져오는 단계
-<img width="..." height="..." alt="스크린샷 2025-09-18 181110" src="https://github.com/user-attachments/assets/7a578bec-434a-4612-97c0-5fb07b8eea2f" />
+<img width="..." height="..." alt="스크린샷 2025-09-18
+<img width="..." height="..." alt="스크린샷 2025-09-18 182800" src="https://github.com/user-attachments/assets/e38ac2e2-8d89-48e1-ae7d-f22445cfcb3a" />
+ 181110" src="https://github.com/user-attachments/assets/7a578bec-434a-4612-97c0-5fb07b8eea2f" />
+
 CPU가 메모리에서 다음에 실행할 명령어를 가져오는 단계입니다.
 
 프로그램 카운터: 이 레지스터는 항상 다음에 실행할 명령어의 메모리 주소를 저장하고 있습니다. 이 단계의 시작 시점에는 첫 번째 명령어의 주소인 100이 저장되어 있습니다.
